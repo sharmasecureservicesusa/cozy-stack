@@ -1,10 +1,5 @@
 name: Build docs and shell completions
-on:
-  push:
-    branches:
-      - master
-    paths:
-      - 'cmd/*.go'
+on: workflow_dispatch
 jobs:
   build_cli:
     runs-on: ubuntu-18.04

@@ -1,8 +1,5 @@
 name: Create releases
-on:
-  push:
-    tags:
-    - '*.*.*' # Matching a version number like 1.4.19
+on: workflow_dispatch
 jobs:
   publish_on_release:
     runs-on: ubuntu-18.04
